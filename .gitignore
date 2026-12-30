@@ -1,0 +1,27 @@
+# Flutter / Dart build outputs
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Android signing secrets — NEVER commit these
+android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+
+# Local OAuth / env secrets
+.env
+*.secret.json
+client_secret*.json
+
+# Temporary zip / OS files
+*.zip
+.DS_Store
+Thumbs.db
